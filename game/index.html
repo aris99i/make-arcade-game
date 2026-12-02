@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EMBERKEEPER — an original arcade game. Keep the last light burning: catch falling embers, blast the gloomshards, graze danger for double points.">
+<title>EMBERKEEPER — an original arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #05060f;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<noscript><p style="color:#f4f1ff;font-family:system-ui,sans-serif;text-align:center;padding-top:40vh">EMBERKEEPER needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
